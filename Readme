@@ -1,6 +1,11 @@
 # Chat AI
 
-A simple LLM chat app built with Python, Streamlit and SQLite.
+
+
+A simple LLM chat app built with Python, Streamlit, and SQLite.
+
+
+
 
 ## Features
 - Streaming replies
