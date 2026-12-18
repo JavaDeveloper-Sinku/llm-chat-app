@@ -1,12 +1,14 @@
+# Chat AI
 
+A simple LLM chat app built with Python, Streamlit and SQLite.
 
+## Features
+- Streaming replies
+- Multiple chats saved in SQLite
+- OpenAI-compatible API (FreeAI)
 
-base url __ https://www.freeai.com/api/v1
-api key -- fai_72E3kNsYwpJz9lU5W69bV3ztwvy6IQ8K
-
-model :  auto/coding:free
-
-
-
-python3 chat.py           ::::::  this for terminal testing 
-streamlit run app.py           ::::::  this for  UI testing 
+## Setup
+1. `python3 -m venv venv && source venv/bin/activate`
+2. `pip install -r requirements.txt`
+3. Create `.env` with `FREEAI_API_KEY=your-token`
+4. `streamlit run app.py`
