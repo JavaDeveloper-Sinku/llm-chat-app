@@ -1,0 +1,12 @@
+
+
+
+base url __ https://www.freeai.com/api/v1
+api key -- fai_72E3kNsYwpJz9lU5W69bV3ztwvy6IQ8K
+
+model :  auto/coding:free
+
+
+
+python3 chat.py           ::::::  this for terminal testing 
+streamlit run app.py           ::::::  this for  UI testing 
